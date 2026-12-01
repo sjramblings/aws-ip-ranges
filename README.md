@@ -9470,6 +9470,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 3.141.102.192/30 | EBS | us-east-2 |
   | 3.146.29.66/31 | EBS | us-east-2 |
   | 3.146.42.64/30 | EBS | us-east-2 |
+  | 13.185.168.0/23 | EFS | us-east-2 |
   | 77.112.112.0/22 | EFS | us-east-2 |
   | 77.112.12.0/22 | EFS | us-east-2 |
   | 77.112.4.0/22 | EFS | us-east-2 |
