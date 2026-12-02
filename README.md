@@ -1316,6 +1316,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 13.196.152.0/22 | EFS | ap-northeast-1 |
   | 13.196.156.0/22 | EFS | ap-northeast-1 |
   | 13.197.100.0/22 | EFS | ap-northeast-1 |
+  | 13.197.174.0/23 | EFS | ap-northeast-1 |
   | 3.112.23.0/29 | EC2_INSTANCE_CONNECT | ap-northeast-1 |
   | 35.72.36.140/31 | KINESIS_VIDEO_STREAMS | ap-northeast-1 |
   | 35.72.36.142/31 | KINESIS_VIDEO_STREAMS | ap-northeast-1 |
@@ -3000,6 +3001,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.78.228.0/22 | AMAZON | ap-southeast-3 |
   | 64.66.153.0/24 | AMAZON | ap-southeast-3 |
   | 65.4.0.0/16 | AMAZON | ap-southeast-3 |
+  | 1.178.86.0/24 | AMAZON | ap-southeast-3 |
   | 54.239.1.144/28 | AMAZON | ap-southeast-3 |
   | 15.232.0.0/16 | AMAZON | ap-southeast-3 |
   | 16.79.0.0/16 | AMAZON | ap-southeast-3 |
@@ -3049,6 +3051,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.94.249.192/28 | EC2 | ap-southeast-3 |
   | 52.95.235.0/24 | EC2 | ap-southeast-3 |
   | 64.66.153.0/24 | EC2 | ap-southeast-3 |
+  | 1.178.86.0/24 | EC2 | ap-southeast-3 |
   | 15.232.0.0/16 | EC2 | ap-southeast-3 |
   | 16.79.0.0/16 | EC2 | ap-southeast-3 |
   | 15.233.0.0/16 | EC2 | ap-southeast-3 |
@@ -8882,6 +8885,8 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 100.62.68.0/22 | EFS | us-east-1 |
   | 184.198.80.0/25 | EFS | us-east-1 |
   | 32.202.228.0/22 | EFS | us-east-1 |
+  | 32.202.232.0/23 | EFS | us-east-1 |
+  | 32.202.234.0/23 | EFS | us-east-1 |
   | 18.206.107.24/29 | EC2_INSTANCE_CONNECT | us-east-1 |
   | 44.220.189.16/31 | KINESIS_VIDEO_STREAMS | us-east-1 |
   | 44.220.189.20/30 | KINESIS_VIDEO_STREAMS | us-east-1 |
@@ -9227,6 +9232,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.230.39.90/31 | AMAZON | us-east-2 |
   | 52.219.228.0/22 | AMAZON | us-east-2 |
   | 15.230.39.178/31 | AMAZON | us-east-2 |
+  | 103.14.4.0/23 | AMAZON | us-east-2 |
   | 52.93.199.94/32 | AMAZON | us-east-2 |
   | 40.235.192.0/18 | AMAZON | us-east-2 |
   | 52.93.199.99/32 | AMAZON | us-east-2 |
@@ -9416,6 +9422,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 198.99.2.0/24 | EC2 | us-east-2 |
   | 192.189.197.0/24 | EC2 | us-east-2 |
   | 3.20.0.0/14 | EC2 | us-east-2 |
+  | 103.14.4.0/23 | EC2 | us-east-2 |
   | 40.235.192.0/18 | EC2 | us-east-2 |
   | 64.252.77.0/24 | EC2 | us-east-2 |
   | 13.184.0.0/13 | EC2 | us-east-2 |
@@ -9437,6 +9444,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 13.248.111.0/24 | GLOBALACCELERATOR | us-east-2 |
   | 15.177.66.0/23 | ROUTE53_HEALTHCHECKS_PUBLISHING | us-east-2 |
   | 3.143.206.104/29 | CODEBUILD | us-east-2 |
+  | 3.43.80.0/25 | CODEBUILD | us-east-2 |
   | 52.15.247.208/29 | CODEBUILD | us-east-2 |
   | 3.12.216.0/22 | API_GATEWAY | us-east-2 |
   | 3.144.141.192/26 | API_GATEWAY | us-east-2 |
