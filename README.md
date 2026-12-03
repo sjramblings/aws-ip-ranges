@@ -634,6 +634,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.177.91.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | af-south-1 |
   | 13.244.202.40/29 | CODEBUILD | af-south-1 |
   | 13.245.166.176/29 | CODEBUILD | af-south-1 |
+  | 3.43.131.0/25 | CODEBUILD | af-south-1 |
   | 13.244.132.0/23 | API_GATEWAY | af-south-1 |
   | 13.246.70.0/23 | API_GATEWAY | af-south-1 |
   | 13.244.244.192/27 | ROUTE53_RESOLVER | af-south-1 |
@@ -795,6 +796,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.177.86.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-east-1 |
   | 15.177.85.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-east-1 |
   | 16.162.162.96/29 | CODEBUILD | ap-east-1 |
+  | 3.45.4.0/25 | CODEBUILD | ap-east-1 |
   | 16.162.52.0/24 | API_GATEWAY | ap-east-1 |
   | 16.163.196.0/22 | API_GATEWAY | ap-east-1 |
   | 16.163.206.0/23 | API_GATEWAY | ap-east-1 |
@@ -1270,6 +1272,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 18.182.96.64/26 | AMAZON_CONNECT | ap-northeast-1 |
   | 15.177.79.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-northeast-1 |
   | 13.112.191.184/29 | CODEBUILD | ap-northeast-1 |
+  | 3.44.158.128/25 | CODEBUILD | ap-northeast-1 |
   | 35.75.131.80/29 | CODEBUILD | ap-northeast-1 |
   | 18.180.88.0/23 | API_GATEWAY | ap-northeast-1 |
   | 3.112.162.0/23 | API_GATEWAY | ap-northeast-1 |
@@ -1552,6 +1555,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 13.124.199.0/24 | CLOUDFRONT_ORIGIN_FACING | ap-northeast-2 |
   | 13.124.145.16/29 | CODEBUILD | ap-northeast-2 |
   | 3.38.90.8/29 | CODEBUILD | ap-northeast-2 |
+  | 3.43.10.128/25 | CODEBUILD | ap-northeast-2 |
   | 15.164.156.0/23 | API_GATEWAY | ap-northeast-2 |
   | 15.165.224.0/23 | API_GATEWAY | ap-northeast-2 |
   | 3.38.229.0/25 | API_GATEWAY | ap-northeast-2 |
@@ -1735,6 +1739,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.193.11.0/24 | AMAZON_CONNECT | ap-northeast-3 |
   | 15.177.77.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-northeast-3 |
   | 15.152.24.128/29 | CODEBUILD | ap-northeast-3 |
+  | 18.96.19.0/25 | CODEBUILD | ap-northeast-3 |
   | 13.208.180.0/24 | API_GATEWAY | ap-northeast-3 |
   | 13.208.194.0/23 | API_GATEWAY | ap-northeast-3 |
   | 15.152.10.0/24 | API_GATEWAY | ap-northeast-3 |
@@ -2040,6 +2045,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.193.0.0/24 | AMAZON_CONNECT | ap-south-1 |
   | 15.177.73.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-south-1 |
   | 13.127.70.136/29 | CODEBUILD | ap-south-1 |
+  | 18.96.235.128/25 | CODEBUILD | ap-south-1 |
   | 3.109.72.152/29 | CODEBUILD | ap-south-1 |
   | 13.200.140.0/23 | API_GATEWAY | ap-south-1 |
   | 13.235.228.0/24 | API_GATEWAY | ap-south-1 |
@@ -2178,6 +2184,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 16.214.44.0/22 | EC2 | ap-south-2 |
   | 15.177.94.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-south-2 |
   | 18.60.78.240/28 | CODEBUILD | ap-south-2 |
+  | 18.99.164.0/25 | CODEBUILD | ap-south-2 |
   | 18.60.65.0/24 | API_GATEWAY | ap-south-2 |
   | 18.61.189.0/24 | API_GATEWAY | ap-south-2 |
   | 18.61.26.0/25 | API_GATEWAY | ap-south-2 |
@@ -2565,6 +2572,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.193.2.0/24 | AMAZON_CONNECT | ap-southeast-1 |
   | 15.177.82.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-southeast-1 |
   | 13.213.75.224/29 | CODEBUILD | ap-southeast-1 |
+  | 18.99.32.128/25 | CODEBUILD | ap-southeast-1 |
   | 52.221.221.128/29 | CODEBUILD | ap-southeast-1 |
   | 13.214.224.0/23 | API_GATEWAY | ap-southeast-1 |
   | 13.214.228.0/22 | API_GATEWAY | ap-southeast-1 |
@@ -2908,6 +2916,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 13.236.8.0/25 | AMAZON_CONNECT | ap-southeast-2 |
   | 15.177.83.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-southeast-2 |
   | 13.55.255.216/29 | CODEBUILD | ap-southeast-2 |
+  | 18.98.207.0/25 | CODEBUILD | ap-southeast-2 |
   | 3.26.127.24/29 | CODEBUILD | ap-southeast-2 |
   | 3.105.172.0/22 | API_GATEWAY | ap-southeast-2 |
   | 3.25.37.128/25 | API_GATEWAY | ap-southeast-2 |
@@ -3066,6 +3075,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 13.248.110.0/24 | GLOBALACCELERATOR | ap-southeast-3 |
   | 15.177.92.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-southeast-3 |
   | 108.137.114.0/28 | CODEBUILD | ap-southeast-3 |
+  | 18.98.101.128/25 | CODEBUILD | ap-southeast-3 |
   | 108.136.170.0/23 | API_GATEWAY | ap-southeast-3 |
   | 108.137.25.0/24 | API_GATEWAY | ap-southeast-3 |
   | 108.137.26.0/24 | API_GATEWAY | ap-southeast-3 |
@@ -3160,6 +3170,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 35.34.104.0/24 | GLOBALACCELERATOR | ap-southeast-4 |
   | 15.177.96.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-southeast-4 |
   | 16.50.248.32/28 | CODEBUILD | ap-southeast-4 |
+  | 18.99.194.128/25 | CODEBUILD | ap-southeast-4 |
   | 16.50.184.0/23 | API_GATEWAY | ap-southeast-4 |
   | 16.50.66.0/24 | API_GATEWAY | ap-southeast-4 |
   | 16.50.67.0/26 | ROUTE53_RESOLVER | ap-southeast-4 |
@@ -3255,6 +3266,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 56.68.0.0/17 | EC2 | ap-southeast-5 |
   | 216.244.1.0/24 | EC2 | ap-southeast-5 |
   | 15.177.95.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-southeast-5 |
+  | 18.97.65.128/25 | CODEBUILD | ap-southeast-5 |
   | 56.68.33.32/28 | CODEBUILD | ap-southeast-5 |
   | 43.216.39.0/24 | API_GATEWAY | ap-southeast-5 |
   | 56.69.224.0/22 | EFS | ap-southeast-5 |
@@ -3331,6 +3343,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 3.2.102.0/24 | EC2 | ap-southeast-6 |
   | 15.177.105.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-southeast-6 |
   | 3.103.24.192/28 | CODEBUILD | ap-southeast-6 |
+  | 5.60.33.128/25 | CODEBUILD | ap-southeast-6 |
   | 3.102.38.0/24 | API_GATEWAY | ap-southeast-6 |
   | 3.103.180.128/25 | EFS | ap-southeast-6 |
   | 3.103.244.0/22 | EFS | ap-southeast-6 |
@@ -3406,6 +3419,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 43.208.0.0/15 | EC2 | ap-southeast-7 |
   | 3.2.88.0/24 | EC2 | ap-southeast-7 |
   | 15.177.103.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ap-southeast-7 |
+  | 18.97.82.128/25 | CODEBUILD | ap-southeast-7 |
   | 43.209.155.112/28 | CODEBUILD | ap-southeast-7 |
   | 43.208.28.0/24 | API_GATEWAY | ap-southeast-7 |
   | 43.210.244.128/25 | EFS | ap-southeast-7 |
@@ -3580,6 +3594,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 13.248.126.0/24 | GLOBALACCELERATOR | ca-central-1 |
   | 15.193.8.0/24 | AMAZON_CONNECT | ca-central-1 |
   | 15.177.84.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | ca-central-1 |
+  | 18.99.9.128/25 | CODEBUILD | ca-central-1 |
   | 3.98.171.224/29 | CODEBUILD | ca-central-1 |
   | 35.182.14.48/29 | CODEBUILD | ca-central-1 |
   | 15.223.52.0/23 | API_GATEWAY | ca-central-1 |
@@ -4518,6 +4533,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 18.184.2.128/25 | AMAZON_CONNECT | eu-central-1 |
   | 35.158.127.64/26 | AMAZON_CONNECT | eu-central-1 |
   | 15.177.68.0/23 | ROUTE53_HEALTHCHECKS_PUBLISHING | eu-central-1 |
+  | 3.40.10.128/25 | CODEBUILD | eu-central-1 |
   | 3.68.251.232/29 | CODEBUILD | eu-central-1 |
   | 35.157.127.248/29 | CODEBUILD | eu-central-1 |
   | 18.153.168.0/23 | API_GATEWAY | eu-central-1 |
@@ -4658,6 +4674,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 3.5.52.0/22 | EC2 | eu-central-2 |
   | 15.177.98.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | eu-central-2 |
   | 16.62.188.224/28 | CODEBUILD | eu-central-2 |
+  | 18.98.226.128/25 | CODEBUILD | eu-central-2 |
   | 16.62.248.128/25 | API_GATEWAY | eu-central-2 |
   | 16.62.51.0/24 | API_GATEWAY | eu-central-2 |
   | 16.63.20.0/25 | API_GATEWAY | eu-central-2 |
@@ -4854,6 +4871,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.177.72.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | eu-north-1 |
   | 13.48.4.192/29 | CODEBUILD | eu-north-1 |
   | 13.51.253.80/29 | CODEBUILD | eu-north-1 |
+  | 18.99.103.128/25 | CODEBUILD | eu-north-1 |
   | 13.48.74.0/24 | API_GATEWAY | eu-north-1 |
   | 13.49.42.0/23 | API_GATEWAY | eu-north-1 |
   | 13.51.120.0/24 | API_GATEWAY | eu-north-1 |
@@ -5091,6 +5109,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.177.90.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | eu-south-1 |
   | 15.160.55.112/29 | CODEBUILD | eu-south-1 |
   | 15.161.192.240/28 | CODEBUILD | eu-south-1 |
+  | 18.99.212.0/25 | CODEBUILD | eu-south-1 |
   | 15.161.140.0/23 | API_GATEWAY | eu-south-1 |
   | 18.102.2.0/23 | API_GATEWAY | eu-south-1 |
   | 15.161.247.128/27 | ROUTE53_RESOLVER | eu-south-1 |
@@ -5254,6 +5273,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 51.48.0.0/15 | EC2 | eu-south-2 |
   | 15.177.97.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | eu-south-2 |
   | 18.100.209.192/28 | CODEBUILD | eu-south-2 |
+  | 18.96.197.0/25 | CODEBUILD | eu-south-2 |
   | 18.100.66.0/23 | API_GATEWAY | eu-south-2 |
   | 35.42.39.0/24 | API_GATEWAY | eu-south-2 |
   | 35.42.40.0/24 | API_GATEWAY | eu-south-2 |
@@ -5738,6 +5758,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.177.89.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | eu-west-1 |
   | 15.177.75.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | eu-west-1 |
   | 3.251.148.120/29 | CODEBUILD | eu-west-1 |
+  | 3.40.146.128/25 | CODEBUILD | eu-west-1 |
   | 34.250.63.248/29 | CODEBUILD | eu-west-1 |
   | 108.128.160.0/23 | API_GATEWAY | eu-west-1 |
   | 108.128.162.0/24 | API_GATEWAY | eu-west-1 |
@@ -6169,6 +6190,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.193.5.0/24 | AMAZON_CONNECT | eu-west-2 |
   | 15.177.78.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | eu-west-2 |
   | 18.169.230.200/29 | CODEBUILD | eu-west-2 |
+  | 3.41.22.0/25 | CODEBUILD | eu-west-2 |
   | 35.176.92.32/29 | CODEBUILD | eu-west-2 |
   | 13.40.202.0/23 | API_GATEWAY | eu-west-2 |
   | 13.40.204.0/22 | API_GATEWAY | eu-west-2 |
@@ -6404,6 +6426,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.82.161.0/24 | GLOBALACCELERATOR | eu-west-3 |
   | 15.177.74.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | eu-west-3 |
   | 13.36.84.112/29 | CODEBUILD | eu-west-3 |
+  | 18.98.68.128/25 | CODEBUILD | eu-west-3 |
   | 52.47.73.72/29 | CODEBUILD | eu-west-3 |
   | 13.36.155.0/24 | API_GATEWAY | eu-west-3 |
   | 13.38.132.0/22 | API_GATEWAY | eu-west-3 |
@@ -6628,6 +6651,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 51.16.0.0/15 | EC2 | il-central-1 |
   | 99.151.152.0/21 | EC2 | il-central-1 |
   | 15.177.99.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | il-central-1 |
+  | 18.96.161.128/25 | CODEBUILD | il-central-1 |
   | 51.16.103.16/28 | CODEBUILD | il-central-1 |
   | 51.16.149.0/24 | API_GATEWAY | il-central-1 |
   | 51.16.150.0/24 | API_GATEWAY | il-central-1 |
@@ -7303,6 +7327,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.177.70.0/23 | ROUTE53_HEALTHCHECKS_PUBLISHING | sa-east-1 |
   | 15.228.126.200/29 | CODEBUILD | sa-east-1 |
   | 18.231.194.8/29 | CODEBUILD | sa-east-1 |
+  | 3.44.196.128/25 | CODEBUILD | sa-east-1 |
   | 15.228.129.0/24 | API_GATEWAY | sa-east-1 |
   | 15.228.144.0/24 | API_GATEWAY | sa-east-1 |
   | 15.228.151.0/24 | API_GATEWAY | sa-east-1 |
@@ -8709,6 +8734,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.193.6.0/24 | AMAZON_CONNECT | us-east-1 |
   | 52.55.191.224/27 | AMAZON_CONNECT | us-east-1 |
   | 15.177.64.0/23 | ROUTE53_HEALTHCHECKS_PUBLISHING | us-east-1 |
+  | 3.41.224.0/25 | CODEBUILD | us-east-1 |
   | 34.228.4.208/28 | CODEBUILD | us-east-1 |
   | 44.192.245.160/28 | CODEBUILD | us-east-1 |
   | 44.192.255.128/28 | CODEBUILD | us-east-1 |
@@ -10358,6 +10384,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.177.81.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | us-west-1 |
   | 13.56.32.200/29 | CODEBUILD | us-west-1 |
   | 3.101.177.48/29 | CODEBUILD | us-west-1 |
+  | 3.42.16.128/25 | CODEBUILD | us-west-1 |
   | 13.52.201.0/24 | API_GATEWAY | us-west-1 |
   | 13.52.202.0/24 | API_GATEWAY | us-west-1 |
   | 18.144.184.0/23 | API_GATEWAY | us-west-1 |
@@ -10957,6 +10984,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 18.236.61.0/25 | AMAZON_CONNECT | us-west-2 |
   | 54.190.198.32/28 | AMAZON_CONNECT | us-west-2 |
   | 15.177.80.0/24 | ROUTE53_HEALTHCHECKS_PUBLISHING | us-west-2 |
+  | 18.98.52.0/25 | CODEBUILD | us-west-2 |
   | 35.82.136.192/29 | CODEBUILD | us-west-2 |
   | 35.83.248.40/29 | CODEBUILD | us-west-2 |
   | 44.242.161.24/29 | CODEBUILD | us-west-2 |
