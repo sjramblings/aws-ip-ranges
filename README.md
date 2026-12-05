@@ -6485,6 +6485,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 51.0.128.0/21 | AMAZON | eusc-de-east-1 |
   | 51.72.0.0/15 | AMAZON | eusc-de-east-1 |
   | 51.166.0.0/15 | AMAZON | eusc-de-east-1 |
+  | 51.0.248.0/24 | AMAZON | eusc-de-east-1 |
   | 51.74.21.0/24 | AMAZON | eusc-de-east-1 |
   | 51.0.140.0/23 | AMAZON | eusc-de-east-1 |
   | 51.74.64.0/18 | AMAZON | eusc-de-east-1 |
@@ -6531,6 +6532,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 51.74.16.0/24 | EC2 | eusc-de-east-1 |
   | 51.0.128.0/21 | EC2 | eusc-de-east-1 |
   | 51.72.0.0/15 | EC2 | eusc-de-east-1 |
+  | 51.0.248.0/24 | EC2 | eusc-de-east-1 |
   | 51.0.140.0/23 | EC2 | eusc-de-east-1 |
   | 51.74.64.0/18 | EC2 | eusc-de-east-1 |
   | 51.224.0.0/15 | EC2 | eusc-de-east-1 |
@@ -9825,6 +9827,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 5.60.48.0/20 | AMAZON | us-south-1 |
   | 15.190.176.0/20 | AMAZON | us-south-1 |
   | 15.248.167.18/32 | AMAZON | us-south-1 |
+  | 15.248.192.0/31 | AMAZON | us-south-1 |
   | 46.168.0.0/15 | AMAZON | us-south-1 |
   | 23.254.28.0/23 | AMAZON | us-south-1 |
   | 15.190.224.0/22 | AMAZON | us-south-1 |
@@ -10705,6 +10708,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.181.116.0/22 | AMAZON | us-west-2-phx-1 |
   | 64.66.129.0/24 | AMAZON | us-west-2 |
   | 150.222.182.17/32 | AMAZON | us-west-2 |
+  | 64.113.200.0/21 | AMAZON | us-west-2 |
   | 15.220.224.0/23 | AMAZON | us-west-2-pdx-1 |
   | 150.222.39.64/26 | AMAZON | us-west-2 |
   | 15.181.250.0/24 | AMAZON | us-west-2-den-1 |
@@ -10968,6 +10972,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 3.4.4.0/24 | EC2 | us-west-2 |
   | 15.181.116.0/22 | EC2 | us-west-2-phx-1 |
   | 64.66.129.0/24 | EC2 | us-west-2 |
+  | 64.113.200.0/21 | EC2 | us-west-2 |
   | 15.220.224.0/23 | EC2 | us-west-2-pdx-1 |
   | 15.181.250.0/24 | EC2 | us-west-2-den-1 |
   | 35.50.131.0/24 | EC2 | us-west-2 |
