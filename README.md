@@ -3679,6 +3679,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.190.48.0/20 | AMAZON | ca-west-1 |
   | 99.151.168.0/21 | AMAZON | ca-west-1 |
   | 16.174.0.0/16 | AMAZON | ca-west-1 |
+  | 16.174.214.0/23 | AMAZON | ca-west-1 |
   | 16.174.54.0/23 | AMAZON | ca-west-1 |
   | 40.176.101.0/26 | AMAZON | ca-west-1 |
   | 40.176.82.0/24 | AMAZON | ca-west-1 |
@@ -6475,6 +6476,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | IP Prefix      | Service | Network Border Group |
   |----------------|---------|----------------------|
   | 51.0.31.0/24 | AMAZON | eusc-de-east-1 |
+  | 51.0.248.0/31 | AMAZON | eusc-de-east-1 |
   | 35.71.94.0/24 | AMAZON | eusc-de-east-1 |
   | 51.0.16.0/21 | AMAZON | eusc-de-east-1 |
   | 51.74.17.0/24 | AMAZON | eusc-de-east-1 |
@@ -6485,7 +6487,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 51.0.128.0/21 | AMAZON | eusc-de-east-1 |
   | 51.72.0.0/15 | AMAZON | eusc-de-east-1 |
   | 51.166.0.0/15 | AMAZON | eusc-de-east-1 |
-  | 51.0.248.0/24 | AMAZON | eusc-de-east-1 |
   | 51.74.21.0/24 | AMAZON | eusc-de-east-1 |
   | 51.0.140.0/23 | AMAZON | eusc-de-east-1 |
   | 51.74.64.0/18 | AMAZON | eusc-de-east-1 |
@@ -6532,7 +6533,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 51.74.16.0/24 | EC2 | eusc-de-east-1 |
   | 51.0.128.0/21 | EC2 | eusc-de-east-1 |
   | 51.72.0.0/15 | EC2 | eusc-de-east-1 |
-  | 51.0.248.0/24 | EC2 | eusc-de-east-1 |
   | 51.0.140.0/23 | EC2 | eusc-de-east-1 |
   | 51.74.64.0/18 | EC2 | eusc-de-east-1 |
   | 51.224.0.0/15 | EC2 | eusc-de-east-1 |
@@ -7475,6 +7475,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 3.4.0.0/24 | AMAZON | us-east-1 |
   | 52.94.152.44/32 | AMAZON | us-east-1 |
   | 3.4.12.39/32 | AMAZON | us-east-1 |
+  | 40.163.7.0/24 | AMAZON | us-east-1 |
   | 52.93.91.102/32 | AMAZON | us-east-1 |
   | 69.107.10.80/29 | AMAZON | us-east-1 |
   | 150.247.33.0/24 | AMAZON | us-east-1 |
@@ -7940,6 +7941,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 173.83.200.0/22 | AMAZON | us-east-1 |
   | 52.95.62.0/24 | AMAZON | us-east-1 |
   | 104.255.56.71/32 | AMAZON | us-east-1 |
+  | 40.163.6.0/24 | AMAZON | us-east-1-mia-2 |
   | 52.93.127.183/32 | AMAZON | us-east-1 |
   | 3.2.2.0/24 | AMAZON | us-east-1-mia-1 |
   | 64.252.66.0/24 | AMAZON | us-east-1 |
@@ -8055,6 +8057,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 16.15.176.0/20 | AMAZON | us-east-1 |
   | 52.93.126.212/32 | AMAZON | us-east-1 |
   | 54.160.0.0/13 | AMAZON | us-east-1 |
+  | 64.190.112.0/24 | AMAZON | us-east-1 |
   | 15.230.66.0/25 | AMAZON | us-east-1 |
   | 52.93.127.164/32 | AMAZON | us-east-1 |
   | 54.234.0.0/15 | AMAZON | us-east-1 |
@@ -8281,6 +8284,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 32.197.52.0/23 | AMAZON | us-east-1 |
   | 32.201.196.0/23 | AMAZON | us-east-1 |
   | 32.201.88.0/23 | AMAZON | us-east-1 |
+  | 32.202.236.0/23 | AMAZON | us-east-1 |
   | 44.199.180.0/23 | AMAZON | us-east-1 |
   | 44.199.222.128/26 | AMAZON | us-east-1 |
   | 44.202.79.128/25 | AMAZON | us-east-1 |
@@ -8399,6 +8403,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 216.244.40.0/21 | EC2 | us-east-1-dfw-1 |
   | 16.15.120.0/22 | EC2 | us-east-1 |
   | 3.4.0.0/24 | EC2 | us-east-1 |
+  | 40.163.7.0/24 | EC2 | us-east-1 |
   | 15.220.222.0/23 | EC2 | us-east-1-mci-1 |
   | 15.181.247.0/24 | EC2 | us-east-1-atl-1 |
   | 18.232.0.0/14 | EC2 | us-east-1 |
@@ -8595,6 +8600,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 18.204.0.0/14 | EC2 | us-east-1 |
   | 54.88.0.0/14 | EC2 | us-east-1 |
   | 173.83.200.0/22 | EC2 | us-east-1 |
+  | 40.163.6.0/24 | EC2 | us-east-1-mia-2 |
   | 3.2.2.0/24 | EC2 | us-east-1-mia-1 |
   | 64.252.66.0/24 | EC2 | us-east-1 |
   | 3.3.5.0/24 | EC2 | us-east-1 |
@@ -8636,6 +8642,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 173.83.199.0/24 | EC2 | us-east-1 |
   | 16.15.176.0/20 | EC2 | us-east-1 |
   | 54.160.0.0/13 | EC2 | us-east-1 |
+  | 64.190.112.0/24 | EC2 | us-east-1 |
   | 54.234.0.0/15 | EC2 | us-east-1 |
   | 15.220.248.0/23 | EC2 | us-east-1-phl-1 |
   | 16.15.104.0/22 | EC2 | us-east-1 |
