@@ -1796,6 +1796,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 35.54.58.0/24 | AMAZON | ap-south-1 |
   | 13.204.0.0/14 | AMAZON | ap-south-1 |
   | 52.93.79.0/24 | AMAZON | ap-south-1 |
+  | 15.248.200.66/32 | AMAZON | ap-south-1 |
   | 15.230.70.0/26 | AMAZON | ap-south-1 |
   | 15.230.253.0/24 | AMAZON | ap-south-1 |
   | 52.93.127.126/32 | AMAZON | ap-south-1 |
@@ -1841,6 +1842,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 65.0.0.0/14 | AMAZON | ap-south-1 |
   | 15.230.70.64/26 | AMAZON | ap-south-1 |
   | 88.108.0.0/14 | AMAZON | ap-south-1 |
+  | 15.248.200.64/32 | AMAZON | ap-south-1 |
   | 64.252.101.0/24 | AMAZON | ap-south-1 |
   | 15.220.227.0/24 | AMAZON | ap-south-1-del-2 |
   | 3.2.116.0/24 | AMAZON | ap-south-1 |
@@ -1854,6 +1856,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 64.66.152.0/24 | AMAZON | ap-south-1 |
   | 52.93.126.205/32 | AMAZON | ap-south-1 |
   | 15.230.54.0/24 | AMAZON | ap-south-1 |
+  | 15.248.200.67/32 | AMAZON | ap-south-1 |
   | 13.162.0.0/16 | AMAZON | ap-south-1 |
   | 150.222.115.0/24 | AMAZON | ap-south-1 |
   | 52.219.160.0/23 | AMAZON | ap-south-1 |
@@ -1870,6 +1873,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.93.99.0/24 | AMAZON | ap-south-1 |
   | 13.200.0.0/15 | AMAZON | ap-south-1 |
   | 15.248.24.0/22 | AMAZON | ap-south-1 |
+  | 15.248.200.65/32 | AMAZON | ap-south-1 |
   | 18.96.224.0/19 | AMAZON | ap-south-1 |
   | 52.94.248.144/28 | AMAZON | ap-south-1 |
   | 99.82.160.0/24 | AMAZON | ap-south-1 |
@@ -3133,6 +3137,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.230.249.0/24 | AMAZON | ap-southeast-4 |
   | 56.96.0.0/16 | AMAZON | ap-southeast-4 |
   | 104.255.59.135/32 | AMAZON | ap-southeast-4 |
+  | 16.27.196.0/23 | AMAZON | ap-southeast-4 |
   | 16.50.144.0/25 | AMAZON | ap-southeast-4 |
   | 16.50.144.128/25 | AMAZON | ap-southeast-4 |
   | 16.50.161.0/25 | AMAZON | ap-southeast-4 |
@@ -10499,7 +10504,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 35.50.132.0/24 | AMAZON | us-west-2 |
   | 70.224.192.0/18 | AMAZON | us-west-2-lax-1 |
   | 69.107.10.136/29 | AMAZON | us-west-2 |
-  | 16.21.104.0/22 | AMAZON | us-west-2 |
   | 15.220.32.0/21 | AMAZON | us-west-2-phx-1 |
   | 15.221.148.0/23 | AMAZON | us-west-2 |
   | 52.93.246.218/31 | AMAZON | us-west-2 |
@@ -10622,7 +10626,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.95.40.0/24 | AMAZON | us-west-2 |
   | 198.41.105.0/24 | AMAZON | us-west-2 |
   | 15.193.136.0/22 | AMAZON | us-west-2 |
-  | 16.21.100.0/22 | AMAZON | us-west-2 |
   | 104.255.57.178/32 | AMAZON | us-west-2 |
   | 15.253.0.0/16 | AMAZON | us-west-2-lax-1 |
   | 35.34.97.0/24 | AMAZON | us-west-2 |
@@ -10687,7 +10690,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.94.197.0/24 | AMAZON | us-west-2 |
   | 54.184.0.0/13 | AMAZON | us-west-2 |
   | 16.147.0.0/16 | AMAZON | us-west-2 |
-  | 16.21.108.0/22 | AMAZON | us-west-2 |
   | 52.144.197.128/26 | AMAZON | us-west-2 |
   | 173.83.204.0/23 | AMAZON | us-west-2 |
   | 35.54.62.0/24 | AMAZON | us-west-2 |
@@ -10703,7 +10705,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 35.155.0.0/16 | AMAZON | us-west-2 |
   | 54.239.2.0/23 | AMAZON | us-west-2 |
   | 3.4.12.42/32 | AMAZON | us-west-2 |
-  | 16.21.96.0/22 | AMAZON | us-west-2 |
   | 104.153.113.0/24 | AMAZON | us-west-2 |
   | 54.239.0.32/28 | AMAZON | us-west-2 |
   | 52.10.0.0/15 | AMAZON | us-west-2 |
@@ -10776,20 +10777,16 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 54.244.52.192/26 | ROUTE53_HEALTHCHECKS | us-west-2 |
   | 54.245.168.0/26 | ROUTE53_HEALTHCHECKS | us-west-2 |
   | 16.12.96.0/21 | S3 | us-west-2 |
-  | 16.21.104.0/22 | S3 | us-west-2 |
   | 16.12.104.0/21 | S3 | us-west-2 |
   | 16.12.88.0/21 | S3 | us-west-2 |
   | 3.5.76.0/22 | S3 | us-west-2 |
   | 16.12.112.0/21 | S3 | us-west-2 |
   | 18.34.244.0/22 | S3 | us-west-2 |
-  | 16.21.100.0/22 | S3 | us-west-2 |
   | 18.34.48.0/20 | S3 | us-west-2 |
   | 3.2.106.0/24 | S3 | us-west-2 |
   | 3.5.80.0/21 | S3 | us-west-2 |
   | 16.15.32.0/20 | S3 | us-west-2 |
   | 52.218.128.0/17 | S3 | us-west-2 |
-  | 16.21.108.0/22 | S3 | us-west-2 |
-  | 16.21.96.0/22 | S3 | us-west-2 |
   | 52.92.128.0/17 | S3 | us-west-2 |
   | 1.178.65.0/24 | S3 | us-west-2 |
   | 1.178.9.0/24 | S3 | us-west-2 |
@@ -10839,7 +10836,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.181.253.0/24 | EC2 | us-west-2-sea-1 |
   | 35.50.132.0/24 | EC2 | us-west-2 |
   | 70.224.192.0/18 | EC2 | us-west-2-lax-1 |
-  | 16.21.104.0/22 | EC2 | us-west-2 |
   | 15.220.32.0/21 | EC2 | us-west-2-phx-1 |
   | 23.254.26.0/23 | EC2 | us-west-2 |
   | 54.245.0.0/16 | EC2 | us-west-2 |
@@ -10919,7 +10915,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.181.248.0/24 | EC2 | us-west-2-las-1b |
   | 198.41.105.0/24 | EC2 | us-west-2 |
   | 15.193.136.0/22 | EC2 | us-west-2 |
-  | 16.21.100.0/22 | EC2 | us-west-2 |
   | 15.253.0.0/16 | EC2 | us-west-2-lax-1 |
   | 15.181.252.0/24 | EC2 | us-west-2-sea-1 |
   | 52.46.180.0/22 | EC2 | us-west-2 |
@@ -10965,7 +10960,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.32.0.0/14 | EC2 | us-west-2 |
   | 54.184.0.0/13 | EC2 | us-west-2 |
   | 16.147.0.0/16 | EC2 | us-west-2 |
-  | 16.21.108.0/22 | EC2 | us-west-2 |
   | 173.83.204.0/23 | EC2 | us-west-2 |
   | 35.54.62.0/24 | EC2 | us-west-2 |
   | 15.181.251.0/24 | EC2 | us-west-2-den-1 |
@@ -10974,7 +10968,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 35.128.64.0/18 | EC2 | us-west-2 |
   | 216.244.5.0/24 | EC2 | us-west-2-lax-1 |
   | 35.155.0.0/16 | EC2 | us-west-2 |
-  | 16.21.96.0/22 | EC2 | us-west-2 |
   | 52.10.0.0/15 | EC2 | us-west-2 |
   | 3.4.4.0/24 | EC2 | us-west-2 |
   | 15.181.116.0/22 | EC2 | us-west-2-phx-1 |

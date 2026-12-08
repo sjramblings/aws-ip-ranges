@@ -10466,6 +10466,12 @@
         "network_border_group": "ap-south-1"
       },
       {
+        "ip_prefix": "15.248.200.66/32",
+        "region": "ap-south-1",
+        "service": "AMAZON",
+        "network_border_group": "ap-south-1"
+      },
+      {
         "ip_prefix": "15.230.70.0/26",
         "region": "ap-south-1",
         "service": "AMAZON",
@@ -10736,6 +10742,12 @@
         "network_border_group": "ap-south-1"
       },
       {
+        "ip_prefix": "15.248.200.64/32",
+        "region": "ap-south-1",
+        "service": "AMAZON",
+        "network_border_group": "ap-south-1"
+      },
+      {
         "ip_prefix": "64.252.101.0/24",
         "region": "ap-south-1",
         "service": "AMAZON",
@@ -10809,6 +10821,12 @@
       },
       {
         "ip_prefix": "15.230.54.0/24",
+        "region": "ap-south-1",
+        "service": "AMAZON",
+        "network_border_group": "ap-south-1"
+      },
+      {
+        "ip_prefix": "15.248.200.67/32",
         "region": "ap-south-1",
         "service": "AMAZON",
         "network_border_group": "ap-south-1"
@@ -10905,6 +10923,12 @@
       },
       {
         "ip_prefix": "15.248.24.0/22",
+        "region": "ap-south-1",
+        "service": "AMAZON",
+        "network_border_group": "ap-south-1"
+      },
+      {
+        "ip_prefix": "15.248.200.65/32",
         "region": "ap-south-1",
         "service": "AMAZON",
         "network_border_group": "ap-south-1"
@@ -18298,6 +18322,12 @@
       },
       {
         "ip_prefix": "104.255.59.135/32",
+        "region": "ap-southeast-4",
+        "service": "AMAZON",
+        "network_border_group": "ap-southeast-4"
+      },
+      {
+        "ip_prefix": "16.27.196.0/23",
         "region": "ap-southeast-4",
         "service": "AMAZON",
         "network_border_group": "ap-southeast-4"
@@ -61389,12 +61419,6 @@
         "network_border_group": "us-west-2"
       },
       {
-        "ip_prefix": "16.21.104.0/22",
-        "region": "us-west-2",
-        "service": "AMAZON",
-        "network_border_group": "us-west-2"
-      },
-      {
         "ip_prefix": "15.220.32.0/21",
         "region": "us-west-2",
         "service": "AMAZON",
@@ -62127,12 +62151,6 @@
         "network_border_group": "us-west-2"
       },
       {
-        "ip_prefix": "16.21.100.0/22",
-        "region": "us-west-2",
-        "service": "AMAZON",
-        "network_border_group": "us-west-2"
-      },
-      {
         "ip_prefix": "104.255.57.178/32",
         "region": "us-west-2",
         "service": "AMAZON",
@@ -62517,12 +62535,6 @@
         "network_border_group": "us-west-2"
       },
       {
-        "ip_prefix": "16.21.108.0/22",
-        "region": "us-west-2",
-        "service": "AMAZON",
-        "network_border_group": "us-west-2"
-      },
-      {
         "ip_prefix": "52.144.197.128/26",
         "region": "us-west-2",
         "service": "AMAZON",
@@ -62608,12 +62620,6 @@
       },
       {
         "ip_prefix": "3.4.12.42/32",
-        "region": "us-west-2",
-        "service": "AMAZON",
-        "network_border_group": "us-west-2"
-      },
-      {
-        "ip_prefix": "16.21.96.0/22",
         "region": "us-west-2",
         "service": "AMAZON",
         "network_border_group": "us-west-2"
@@ -63051,12 +63057,6 @@
         "network_border_group": "us-west-2"
       },
       {
-        "ip_prefix": "16.21.104.0/22",
-        "region": "us-west-2",
-        "service": "S3",
-        "network_border_group": "us-west-2"
-      },
-      {
         "ip_prefix": "16.12.104.0/21",
         "region": "us-west-2",
         "service": "S3",
@@ -63087,12 +63087,6 @@
         "network_border_group": "us-west-2"
       },
       {
-        "ip_prefix": "16.21.100.0/22",
-        "region": "us-west-2",
-        "service": "S3",
-        "network_border_group": "us-west-2"
-      },
-      {
         "ip_prefix": "18.34.48.0/20",
         "region": "us-west-2",
         "service": "S3",
@@ -63118,18 +63112,6 @@
       },
       {
         "ip_prefix": "52.218.128.0/17",
-        "region": "us-west-2",
-        "service": "S3",
-        "network_border_group": "us-west-2"
-      },
-      {
-        "ip_prefix": "16.21.108.0/22",
-        "region": "us-west-2",
-        "service": "S3",
-        "network_border_group": "us-west-2"
-      },
-      {
-        "ip_prefix": "16.21.96.0/22",
         "region": "us-west-2",
         "service": "S3",
         "network_border_group": "us-west-2"
@@ -63427,12 +63409,6 @@
         "region": "us-west-2",
         "service": "EC2",
         "network_border_group": "us-west-2-lax-1"
-      },
-      {
-        "ip_prefix": "16.21.104.0/22",
-        "region": "us-west-2",
-        "service": "EC2",
-        "network_border_group": "us-west-2"
       },
       {
         "ip_prefix": "15.220.32.0/21",
@@ -63909,12 +63885,6 @@
         "network_border_group": "us-west-2"
       },
       {
-        "ip_prefix": "16.21.100.0/22",
-        "region": "us-west-2",
-        "service": "EC2",
-        "network_border_group": "us-west-2"
-      },
-      {
         "ip_prefix": "15.253.0.0/16",
         "region": "us-west-2",
         "service": "EC2",
@@ -64185,12 +64155,6 @@
         "network_border_group": "us-west-2"
       },
       {
-        "ip_prefix": "16.21.108.0/22",
-        "region": "us-west-2",
-        "service": "EC2",
-        "network_border_group": "us-west-2"
-      },
-      {
         "ip_prefix": "173.83.204.0/23",
         "region": "us-west-2",
         "service": "EC2",
@@ -64234,12 +64198,6 @@
       },
       {
         "ip_prefix": "35.155.0.0/16",
-        "region": "us-west-2",
-        "service": "EC2",
-        "network_border_group": "us-west-2"
-      },
-      {
-        "ip_prefix": "16.21.96.0/22",
         "region": "us-west-2",
         "service": "EC2",
         "network_border_group": "us-west-2"
