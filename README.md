@@ -1788,6 +1788,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   |----------------|---------|----------------------|
   | 16.4.0.0/16 | AMAZON | ap-south-1 |
   | 3.108.0.0/14 | AMAZON | ap-south-1 |
+  | 15.248.200.83/32 | AMAZON | ap-south-1 |
   | 13.248.117.0/24 | AMAZON | ap-south-1 |
   | 31.220.235.0/24 | AMAZON | ap-south-1 |
   | 52.93.127.133/32 | AMAZON | ap-south-1 |
@@ -1813,14 +1814,17 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 35.55.14.0/24 | AMAZON | ap-south-1 |
   | 69.107.12.192/29 | AMAZON | ap-south-1 |
   | 52.93.148.0/26 | AMAZON | ap-south-1 |
+  | 15.248.200.79/32 | AMAZON | ap-south-1 |
   | 13.248.105.0/24 | AMAZON | ap-south-1 |
   | 52.144.228.0/31 | AMAZON | ap-south-1 |
   | 52.93.148.128/26 | AMAZON | ap-south-1 |
   | 15.220.232.0/24 | AMAZON | ap-south-1-ccu-2 |
   | 52.93.127.131/32 | AMAZON | ap-south-1 |
   | 52.94.198.80/28 | AMAZON | ap-south-1 |
+  | 15.248.200.68/32 | AMAZON | ap-south-1 |
   | 69.107.12.104/29 | AMAZON | ap-south-1 |
   | 150.222.123.0/24 | AMAZON | ap-south-1 |
+  | 15.248.200.69/32 | AMAZON | ap-south-1 |
   | 54.239.0.208/28 | AMAZON | ap-south-1 |
   | 35.55.13.0/24 | AMAZON | ap-south-1 |
   | 52.93.126.244/32 | AMAZON | ap-south-1 |
@@ -1838,15 +1842,18 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 69.107.11.120/29 | AMAZON | ap-south-1 |
   | 3.4.12.22/32 | AMAZON | ap-south-1 |
   | 16.12.36.0/22 | AMAZON | ap-south-1 |
+  | 15.248.200.72/32 | AMAZON | ap-south-1 |
   | 52.95.249.0/24 | AMAZON | ap-south-1 |
   | 65.0.0.0/14 | AMAZON | ap-south-1 |
   | 15.230.70.64/26 | AMAZON | ap-south-1 |
   | 88.108.0.0/14 | AMAZON | ap-south-1 |
   | 15.248.200.64/32 | AMAZON | ap-south-1 |
+  | 15.248.200.73/32 | AMAZON | ap-south-1 |
   | 64.252.101.0/24 | AMAZON | ap-south-1 |
   | 15.220.227.0/24 | AMAZON | ap-south-1-del-2 |
   | 3.2.116.0/24 | AMAZON | ap-south-1 |
   | 15.177.73.0/24 | AMAZON | ap-south-1 |
+  | 15.248.200.71/32 | AMAZON | ap-south-1 |
   | 52.144.223.128/26 | AMAZON | ap-south-1 |
   | 15.230.1.0/24 | AMAZON | ap-south-1 |
   | 13.232.0.0/14 | AMAZON | ap-south-1 |
@@ -1867,6 +1874,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 13.126.0.0/15 | AMAZON | ap-south-1 |
   | 13.202.0.0/15 | AMAZON | ap-south-1 |
   | 15.206.0.0/15 | AMAZON | ap-south-1 |
+  | 15.248.200.80/32 | AMAZON | ap-south-1 |
   | 150.222.83.0/24 | AMAZON | ap-south-1 |
   | 52.93.127.129/32 | AMAZON | ap-south-1 |
   | 150.222.8.0/24 | AMAZON | ap-south-1 |
@@ -1876,16 +1884,19 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.248.200.65/32 | AMAZON | ap-south-1 |
   | 18.96.224.0/19 | AMAZON | ap-south-1 |
   | 52.94.248.144/28 | AMAZON | ap-south-1 |
+  | 15.248.200.74/32 | AMAZON | ap-south-1 |
   | 99.82.160.0/24 | AMAZON | ap-south-1 |
   | 15.230.203.0/24 | AMAZON | ap-south-1 |
   | 3.4.15.32/29 | AMAZON | ap-south-1 |
   | 3.5.212.0/23 | AMAZON | ap-south-1 |
   | 52.93.68.0/24 | AMAZON | ap-south-1 |
   | 52.219.64.0/22 | AMAZON | ap-south-1 |
+  | 15.248.200.75/32 | AMAZON | ap-south-1 |
   | 52.93.98.0/24 | AMAZON | ap-south-1 |
   | 15.230.70.128/26 | AMAZON | ap-south-1 |
   | 15.193.0.0/24 | AMAZON | ap-south-1 |
   | 52.66.0.0/16 | AMAZON | ap-south-1 |
+  | 15.248.200.70/32 | AMAZON | ap-south-1 |
   | 3.4.12.20/32 | AMAZON | ap-south-1 |
   | 35.50.232.0/24 | AMAZON | ap-south-1 |
   | 104.255.59.91/32 | AMAZON | ap-south-1 |
@@ -1895,6 +1906,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 56.246.0.0/16 | AMAZON | ap-south-1 |
   | 45.33.174.0/24 | AMAZON | ap-south-1 |
   | 52.219.156.0/22 | AMAZON | ap-south-1 |
+  | 15.248.200.77/32 | AMAZON | ap-south-1 |
   | 216.244.3.0/24 | AMAZON | ap-south-1 |
   | 52.93.140.0/24 | AMAZON | ap-south-1 |
   | 52.93.148.64/26 | AMAZON | ap-south-1 |
@@ -1904,14 +1916,18 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 35.154.0.0/16 | AMAZON | ap-south-1 |
   | 52.144.228.2/31 | AMAZON | ap-south-1 |
   | 52.93.127.130/32 | AMAZON | ap-south-1 |
+  | 15.248.200.78/32 | AMAZON | ap-south-1 |
+  | 15.248.200.82/32 | AMAZON | ap-south-1 |
   | 64.252.98.0/24 | AMAZON | ap-south-1 |
   | 15.129.68.0/23 | AMAZON | ap-south-1 |
   | 52.95.80.0/20 | AMAZON | ap-south-1 |
+  | 15.248.200.76/32 | AMAZON | ap-south-1 |
   | 43.249.46.0/24 | AMAZON | ap-south-1 |
   | 15.230.194.0/24 | AMAZON | ap-south-1 |
   | 52.95.96.0/22 | AMAZON | ap-south-1 |
   | 52.144.223.64/26 | AMAZON | ap-south-1 |
   | 69.107.12.200/29 | AMAZON | ap-south-1 |
+  | 15.248.200.81/32 | AMAZON | ap-south-1 |
   | 150.222.113.0/24 | AMAZON | ap-south-1 |
   | 52.93.127.128/32 | AMAZON | ap-south-1 |
   | 80.126.1.0/24 | AMAZON | ap-south-1 |
@@ -3781,7 +3797,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 54.222.48.0/22 | AMAZON | cn-north-1 |
   | 15.230.41.0/24 | AMAZON | cn-north-1 |
   | 54.222.68.0/23 | AMAZON | cn-north-1 |
-  | 107.176.0.0/15 | AMAZON | cn-north-1 |
   | 54.222.96.0/22 | AMAZON | cn-north-1 |
   | 54.222.58.32/28 | AMAZON | cn-north-1 |
   | 140.179.15.0/26 | AMAZON | cn-north-1 |
@@ -3840,7 +3855,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 71.136.64.0/18 | EC2 | cn-north-1 |
   | 43.196.0.0/16 | EC2 | cn-north-1 |
   | 54.222.36.0/22 | EC2 | cn-north-1 |
-  | 107.176.0.0/15 | EC2 | cn-north-1 |
   | 54.222.58.32/28 | EC2 | cn-north-1 |
   | 54.222.32.0/22 | ROUTE53 | cn-north-1 |
   | 54.222.36.0/22 | ROUTE53 | cn-north-1 |
@@ -6574,6 +6588,8 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 51.224.184.0/24 | API_GATEWAY | eusc-de-east-1 |
   | 51.72.26.128/25 | EFS | eusc-de-east-1 |
   | 51.72.40.0/25 | EFS | eusc-de-east-1 |
+  | 51.72.48.0/22 | EFS | eusc-de-east-1 |
+  | 51.72.52.0/22 | EFS | eusc-de-east-1 |
   | 51.72.56.0/22 | EFS | eusc-de-east-1 |
   | 51.0.31.0/24 | DYNAMODB | eusc-de-east-1 |
   | 35.71.94.0/24 | DYNAMODB | eusc-de-east-1 |
