@@ -2004,6 +2004,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 13.204.0.0/14 | EC2 | ap-south-1 |
   | 99.77.238.0/24 | EC2 | ap-south-1 |
   | 35.55.15.0/24 | EC2 | ap-south-1 |
+  | 56.244.0.0/16 | EC2 | ap-south-1 |
   | 3.5.208.0/22 | EC2 | ap-south-1 |
   | 35.50.233.0/24 | EC2 | ap-south-1 |
   | 35.55.14.0/24 | EC2 | ap-south-1 |
@@ -3030,7 +3031,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.78.228.0/22 | AMAZON | ap-southeast-3 |
   | 64.66.153.0/24 | AMAZON | ap-southeast-3 |
   | 65.4.0.0/16 | AMAZON | ap-southeast-3 |
-  | 1.178.86.0/24 | AMAZON | ap-southeast-3 |
   | 54.239.1.144/28 | AMAZON | ap-southeast-3 |
   | 15.232.0.0/16 | AMAZON | ap-southeast-3 |
   | 16.79.0.0/16 | AMAZON | ap-southeast-3 |
@@ -3081,7 +3081,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.94.249.192/28 | EC2 | ap-southeast-3 |
   | 52.95.235.0/24 | EC2 | ap-southeast-3 |
   | 64.66.153.0/24 | EC2 | ap-southeast-3 |
-  | 1.178.86.0/24 | EC2 | ap-southeast-3 |
   | 15.232.0.0/16 | EC2 | ap-southeast-3 |
   | 16.79.0.0/16 | EC2 | ap-southeast-3 |
   | 15.233.0.0/16 | EC2 | ap-southeast-3 |
@@ -3157,6 +3156,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 104.255.59.135/32 | AMAZON | ap-southeast-4 |
   | 16.27.196.0/23 | AMAZON | ap-southeast-4 |
   | 16.27.198.0/23 | AMAZON | ap-southeast-4 |
+  | 16.27.202.0/23 | AMAZON | ap-southeast-4 |
   | 16.50.144.0/25 | AMAZON | ap-southeast-4 |
   | 16.50.144.128/25 | AMAZON | ap-southeast-4 |
   | 16.50.161.0/25 | AMAZON | ap-southeast-4 |
