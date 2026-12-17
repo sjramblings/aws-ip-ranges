@@ -3033,6 +3033,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.78.228.0/22 | AMAZON | ap-southeast-3 |
   | 64.66.153.0/24 | AMAZON | ap-southeast-3 |
   | 65.4.0.0/16 | AMAZON | ap-southeast-3 |
+  | 1.178.86.0/24 | AMAZON | ap-southeast-3 |
   | 54.239.1.144/28 | AMAZON | ap-southeast-3 |
   | 15.232.0.0/16 | AMAZON | ap-southeast-3 |
   | 16.79.0.0/16 | AMAZON | ap-southeast-3 |
@@ -3083,6 +3084,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.94.249.192/28 | EC2 | ap-southeast-3 |
   | 52.95.235.0/24 | EC2 | ap-southeast-3 |
   | 64.66.153.0/24 | EC2 | ap-southeast-3 |
+  | 1.178.86.0/24 | EC2 | ap-southeast-3 |
   | 15.232.0.0/16 | EC2 | ap-southeast-3 |
   | 16.79.0.0/16 | EC2 | ap-southeast-3 |
   | 15.233.0.0/16 | EC2 | ap-southeast-3 |
@@ -4667,6 +4669,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.230.244.0/24 | AMAZON | eu-central-2 |
   | 70.232.112.0/21 | AMAZON | eu-central-2 |
   | 3.5.52.0/22 | AMAZON | eu-central-2 |
+  | 16.18.246.0/23 | AMAZON | eu-central-2 |
   | 16.62.140.0/25 | AMAZON | eu-central-2 |
   | 16.62.140.128/25 | AMAZON | eu-central-2 |
   | 16.62.141.0/24 | AMAZON | eu-central-2 |
@@ -7460,6 +7463,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 83.160.95.0/24 | AMAZON | sa-west-1 |
   | 83.160.96.0/24 | AMAZON | sa-west-1 |
   | 83.160.97.0/24 | AMAZON | sa-west-1 |
+  | 83.161.62.0/23 | AMAZON | sa-west-1 |
   | 16.12.120.0/22 | S3 | sa-west-1 |
   | 16.15.24.0/22 | S3 | sa-west-1 |
   | 23.254.120.0/21 | EC2 | sa-west-1 |
@@ -8325,6 +8329,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 32.201.88.0/23 | AMAZON | us-east-1 |
   | 32.202.236.0/23 | AMAZON | us-east-1 |
   | 32.203.32.0/23 | AMAZON | us-east-1 |
+  | 32.203.36.0/23 | AMAZON | us-east-1 |
   | 44.199.180.0/23 | AMAZON | us-east-1 |
   | 44.199.222.128/26 | AMAZON | us-east-1 |
   | 44.202.79.128/25 | AMAZON | us-east-1 |
@@ -9312,7 +9317,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.230.39.90/31 | AMAZON | us-east-2 |
   | 52.219.228.0/22 | AMAZON | us-east-2 |
   | 15.230.39.178/31 | AMAZON | us-east-2 |
-  | 103.14.4.0/23 | AMAZON | us-east-2 |
   | 52.93.199.94/32 | AMAZON | us-east-2 |
   | 16.15.144.0/22 | AMAZON | us-east-2 |
   | 40.235.192.0/18 | AMAZON | us-east-2 |
@@ -9508,7 +9512,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 198.99.2.0/24 | EC2 | us-east-2 |
   | 192.189.197.0/24 | EC2 | us-east-2 |
   | 3.20.0.0/14 | EC2 | us-east-2 |
-  | 103.14.4.0/23 | EC2 | us-east-2 |
   | 16.15.144.0/22 | EC2 | us-east-2 |
   | 40.235.192.0/18 | EC2 | us-east-2 |
   | 64.252.77.0/24 | EC2 | us-east-2 |
@@ -9851,6 +9854,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | IP Prefix      | Service | Network Border Group |
   |----------------|---------|----------------------|
   | 15.248.167.20/32 | AMAZON | us-south-1 |
+  | 15.248.192.7/32 | AMAZON | us-south-1 |
   | 15.248.167.21/32 | AMAZON | us-south-1 |
   | 15.248.167.8/32 | AMAZON | us-south-1 |
   | 52.94.250.192/28 | AMAZON | us-south-1 |
@@ -9866,11 +9870,13 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.248.167.6/32 | AMAZON | us-south-1 |
   | 150.222.56.0/27 | AMAZON | us-south-1 |
   | 64.37.64.0/18 | AMAZON | us-south-1 |
+  | 15.248.192.8/32 | AMAZON | us-south-1 |
   | 23.254.32.0/21 | AMAZON | us-south-1 |
   | 15.248.167.9/32 | AMAZON | us-south-1 |
   | 15.248.195.0/24 | AMAZON | us-south-1 |
   | 150.222.55.192/27 | AMAZON | us-south-1 |
   | 15.248.167.1/32 | AMAZON | us-south-1 |
+  | 15.248.192.6/32 | AMAZON | us-south-1 |
   | 15.248.167.3/32 | AMAZON | us-south-1 |
   | 15.248.167.14/32 | AMAZON | us-south-1 |
   | 150.222.55.224/27 | AMAZON | us-south-1 |
@@ -9899,6 +9905,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.248.192.5/32 | AMAZON | us-south-1 |
   | 15.248.167.24/31 | AMAZON | us-south-1 |
   | 15.248.167.22/32 | AMAZON | us-south-1 |
+  | 15.248.192.9/32 | AMAZON | us-south-1 |
   | 1.179.103.0/24 | AMAZON | us-south-1 |
   | 15.248.167.26/31 | AMAZON | us-south-1 |
   | 15.177.108.0/24 | AMAZON | us-south-1 |
