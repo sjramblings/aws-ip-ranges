@@ -3268,6 +3268,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 43.217.174.0/23 | AMAZON | ap-southeast-5 |
   | 56.68.36.0/23 | AMAZON | ap-southeast-5 |
   | 56.69.112.0/23 | AMAZON | ap-southeast-5 |
+  | 56.70.108.0/23 | AMAZON | ap-southeast-5 |
   | 16.12.44.0/24 | S3 | ap-southeast-5 |
   | 3.2.123.0/24 | S3 | ap-southeast-5 |
   | 16.12.42.0/23 | S3 | ap-southeast-5 |
@@ -9908,6 +9909,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.248.192.9/32 | AMAZON | us-south-1 |
   | 1.179.103.0/24 | AMAZON | us-south-1 |
   | 15.248.167.26/31 | AMAZON | us-south-1 |
+  | 15.248.167.28/31 | AMAZON | us-south-1 |
   | 15.177.108.0/24 | AMAZON | us-south-1 |
   | 15.248.167.4/32 | AMAZON | us-south-1 |
   | 15.248.167.2/32 | AMAZON | us-south-1 |
@@ -10697,6 +10699,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 76.197.128.0/18 | AMAZON | us-west-2 |
   | 15.248.208.128/26 | AMAZON | us-west-2 |
   | 18.34.48.0/20 | AMAZON | us-west-2 |
+  | 64.27.3.0/24 | AMAZON | us-west-2 |
   | 15.181.16.0/20 | AMAZON | us-west-2-den-1 |
   | 16.144.0.0/16 | AMAZON | us-west-2 |
   | 150.222.102.0/24 | AMAZON | us-west-2 |
@@ -10714,6 +10717,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 3.5.80.0/21 | AMAZON | us-west-2 |
   | 64.113.192.0/22 | AMAZON | us-west-2 |
   | 15.129.60.0/24 | AMAZON | us-west-2 |
+  | 64.27.10.0/24 | AMAZON | us-west-2-lax-1 |
   | 184.32.0.0/14 | AMAZON | us-west-2 |
   | 1.178.9.0/24 | AMAZON | us-west-2 |
   | 16.15.32.0/20 | AMAZON | us-west-2 |
@@ -10980,6 +10984,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 155.146.144.0/20 | EC2 | us-west-2-wl1-den-wlz-1 |
   | 76.197.128.0/18 | EC2 | us-west-2 |
   | 18.34.48.0/20 | EC2 | us-west-2 |
+  | 64.27.3.0/24 | EC2 | us-west-2 |
   | 15.181.16.0/20 | EC2 | us-west-2-den-1 |
   | 16.144.0.0/16 | EC2 | us-west-2 |
   | 3.2.106.0/24 | EC2 | us-west-2 |
@@ -10992,6 +10997,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 3.5.80.0/21 | EC2 | us-west-2 |
   | 64.113.192.0/22 | EC2 | us-west-2 |
   | 15.129.60.0/24 | EC2 | us-west-2 |
+  | 64.27.10.0/24 | EC2 | us-west-2-lax-1 |
   | 184.32.0.0/14 | EC2 | us-west-2 |
   | 1.178.9.0/24 | EC2 | us-west-2 |
   | 16.15.32.0/20 | EC2 | us-west-2 |
