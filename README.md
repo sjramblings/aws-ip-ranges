@@ -1968,6 +1968,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.252.216.0/23 | AMAZON | ap-south-1 |
   | 15.252.46.0/23 | AMAZON | ap-south-1 |
   | 15.252.48.0/23 | AMAZON | ap-south-1 |
+  | 16.4.204.0/23 | AMAZON | ap-south-1 |
   | 3.110.57.0/24 | AMAZON | ap-south-1 |
   | 3.110.71.0/26 | AMAZON | ap-south-1 |
   | 3.6.70.128/26 | AMAZON | ap-south-1 |
@@ -3033,7 +3034,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.78.228.0/22 | AMAZON | ap-southeast-3 |
   | 64.66.153.0/24 | AMAZON | ap-southeast-3 |
   | 65.4.0.0/16 | AMAZON | ap-southeast-3 |
-  | 1.178.86.0/24 | AMAZON | ap-southeast-3 |
   | 54.239.1.144/28 | AMAZON | ap-southeast-3 |
   | 15.232.0.0/16 | AMAZON | ap-southeast-3 |
   | 16.79.0.0/16 | AMAZON | ap-southeast-3 |
@@ -3084,7 +3084,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.94.249.192/28 | EC2 | ap-southeast-3 |
   | 52.95.235.0/24 | EC2 | ap-southeast-3 |
   | 64.66.153.0/24 | EC2 | ap-southeast-3 |
-  | 1.178.86.0/24 | EC2 | ap-southeast-3 |
   | 15.232.0.0/16 | EC2 | ap-southeast-3 |
   | 16.79.0.0/16 | EC2 | ap-southeast-3 |
   | 15.233.0.0/16 | EC2 | ap-southeast-3 |
@@ -6516,6 +6515,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 51.0.31.0/24 | AMAZON | eusc-de-east-1 |
   | 51.0.248.0/31 | AMAZON | eusc-de-east-1 |
   | 35.71.94.0/24 | AMAZON | eusc-de-east-1 |
+  | 51.151.0.0/18 | AMAZON | eusc-de-east-1 |
   | 51.0.16.0/21 | AMAZON | eusc-de-east-1 |
   | 51.74.17.0/24 | AMAZON | eusc-de-east-1 |
   | 51.74.16.0/24 | AMAZON | eusc-de-east-1 |
@@ -6568,6 +6568,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 51.74.17.0/24 | S3 | eusc-de-east-1 |
   | 51.0.31.0/24 | EC2 | eusc-de-east-1 |
   | 35.71.94.0/24 | EC2 | eusc-de-east-1 |
+  | 51.151.0.0/18 | EC2 | eusc-de-east-1 |
   | 51.74.17.0/24 | EC2 | eusc-de-east-1 |
   | 51.74.16.0/24 | EC2 | eusc-de-east-1 |
   | 51.0.128.0/21 | EC2 | eusc-de-east-1 |
@@ -7089,6 +7090,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 78.13.188.0/23 | AMAZON | mx-central-1 |
   | 78.13.88.0/23 | AMAZON | mx-central-1 |
   | 78.14.116.0/23 | AMAZON | mx-central-1 |
+  | 78.15.26.0/23 | AMAZON | mx-central-1 |
   | 16.12.71.0/24 | S3 | mx-central-1 |
   | 16.12.72.0/23 | S3 | mx-central-1 |
   | 3.5.192.0/22 | S3 | mx-central-1 |
