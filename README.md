@@ -3340,6 +3340,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.190.240.0/22 | AMAZON | ap-southeast-6 |
   | 3.102.0.0/15 | AMAZON | ap-southeast-6 |
   | 3.2.102.0/24 | AMAZON | ap-southeast-6 |
+  | 182.24.66.0/23 | AMAZON | ap-southeast-6 |
   | 3.102.47.0/24 | AMAZON | ap-southeast-6 |
   | 3.102.48.0/24 | AMAZON | ap-southeast-6 |
   | 3.102.49.0/24 | AMAZON | ap-southeast-6 |
@@ -3424,6 +3425,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 43.208.76.0/23 | AMAZON | ap-southeast-7 |
   | 43.210.10.0/23 | AMAZON | ap-southeast-7 |
   | 43.210.12.0/23 | AMAZON | ap-southeast-7 |
+  | 43.211.168.0/23 | AMAZON | ap-southeast-7 |
   | 3.5.60.0/22 | S3 | ap-southeast-7 |
   | 3.2.124.0/24 | S3 | ap-southeast-7 |
   | 16.12.76.0/23 | S3 | ap-southeast-7 |
