@@ -17,6 +17,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.197.34.0/23 | AMAZON | GLOBAL |
   | 15.197.36.0/22 | AMAZON | GLOBAL |
   | 40.168.227.0/24 | AMAZON | GLOBAL |
+  | 103.14.5.0/24 | AMAZON | GLOBAL |
   | 180.163.57.128/26 | AMAZON | GLOBAL |
   | 66.182.96.0/20 | AMAZON | GLOBAL |
   | 99.181.64.0/18 | AMAZON | GLOBAL |
@@ -31,6 +32,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.197.32.0/23 | AMAZON | GLOBAL |
   | 204.246.173.0/24 | AMAZON | GLOBAL |
   | 80.126.15.0/24 | AMAZON | GLOBAL |
+  | 103.14.4.0/24 | AMAZON | GLOBAL |
   | 205.251.200.0/23 | AMAZON | GLOBAL |
   | 23.228.244.0/24 | AMAZON | GLOBAL |
   | 15.197.0.0/23 | AMAZON | GLOBAL |
@@ -423,9 +425,11 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 64.252.64.0/18 | CLOUDFRONT | GLOBAL |
   | 15.197.34.0/23 | GLOBALACCELERATOR | GLOBAL |
   | 15.197.36.0/22 | GLOBALACCELERATOR | GLOBAL |
+  | 103.14.5.0/24 | GLOBALACCELERATOR | GLOBAL |
   | 66.182.96.0/20 | GLOBALACCELERATOR | GLOBAL |
   | 15.197.64.0/19 | GLOBALACCELERATOR | GLOBAL |
   | 15.197.32.0/23 | GLOBALACCELERATOR | GLOBAL |
+  | 103.14.4.0/24 | GLOBALACCELERATOR | GLOBAL |
   | 15.197.0.0/23 | GLOBALACCELERATOR | GLOBAL |
   | 15.197.16.0/23 | GLOBALACCELERATOR | GLOBAL |
   | 54.230.192.0/21 | GLOBALACCELERATOR | GLOBAL |
@@ -3034,7 +3038,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.78.228.0/22 | AMAZON | ap-southeast-3 |
   | 64.66.153.0/24 | AMAZON | ap-southeast-3 |
   | 65.4.0.0/16 | AMAZON | ap-southeast-3 |
-  | 1.178.86.0/24 | AMAZON | ap-southeast-3 |
   | 54.239.1.144/28 | AMAZON | ap-southeast-3 |
   | 15.232.0.0/16 | AMAZON | ap-southeast-3 |
   | 16.79.0.0/16 | AMAZON | ap-southeast-3 |
@@ -3085,7 +3088,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.94.249.192/28 | EC2 | ap-southeast-3 |
   | 52.95.235.0/24 | EC2 | ap-southeast-3 |
   | 64.66.153.0/24 | EC2 | ap-southeast-3 |
-  | 1.178.86.0/24 | EC2 | ap-southeast-3 |
   | 15.232.0.0/16 | EC2 | ap-southeast-3 |
   | 16.79.0.0/16 | EC2 | ap-southeast-3 |
   | 15.233.0.0/16 | EC2 | ap-southeast-3 |
@@ -8978,6 +8980,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 32.202.232.0/23 | EFS | us-east-1 |
   | 32.202.234.0/23 | EFS | us-east-1 |
   | 32.203.38.0/23 | EFS | us-east-1 |
+  | 32.203.40.0/23 | EFS | us-east-1 |
   | 18.206.107.24/29 | EC2_INSTANCE_CONNECT | us-east-1 |
   | 44.220.189.16/31 | KINESIS_VIDEO_STREAMS | us-east-1 |
   | 44.220.189.20/30 | KINESIS_VIDEO_STREAMS | us-east-1 |

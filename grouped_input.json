@@ -51,6 +51,12 @@
         "network_border_group": "GLOBAL"
       },
       {
+        "ip_prefix": "103.14.5.0/24",
+        "region": "GLOBAL",
+        "service": "AMAZON",
+        "network_border_group": "GLOBAL"
+      },
+      {
         "ip_prefix": "180.163.57.128/26",
         "region": "GLOBAL",
         "service": "AMAZON",
@@ -130,6 +136,12 @@
       },
       {
         "ip_prefix": "80.126.15.0/24",
+        "region": "GLOBAL",
+        "service": "AMAZON",
+        "network_border_group": "GLOBAL"
+      },
+      {
+        "ip_prefix": "103.14.4.0/24",
         "region": "GLOBAL",
         "service": "AMAZON",
         "network_border_group": "GLOBAL"
@@ -2487,6 +2499,12 @@
         "network_border_group": "GLOBAL"
       },
       {
+        "ip_prefix": "103.14.5.0/24",
+        "region": "GLOBAL",
+        "service": "GLOBALACCELERATOR",
+        "network_border_group": "GLOBAL"
+      },
+      {
         "ip_prefix": "66.182.96.0/20",
         "region": "GLOBAL",
         "service": "GLOBALACCELERATOR",
@@ -2500,6 +2518,12 @@
       },
       {
         "ip_prefix": "15.197.32.0/23",
+        "region": "GLOBAL",
+        "service": "GLOBALACCELERATOR",
+        "network_border_group": "GLOBAL"
+      },
+      {
+        "ip_prefix": "103.14.4.0/24",
         "region": "GLOBAL",
         "service": "GLOBALACCELERATOR",
         "network_border_group": "GLOBAL"
@@ -17746,12 +17770,6 @@
         "network_border_group": "ap-southeast-3"
       },
       {
-        "ip_prefix": "1.178.86.0/24",
-        "region": "ap-southeast-3",
-        "service": "AMAZON",
-        "network_border_group": "ap-southeast-3"
-      },
-      {
         "ip_prefix": "54.239.1.144/28",
         "region": "ap-southeast-3",
         "service": "AMAZON",
@@ -18047,12 +18065,6 @@
       },
       {
         "ip_prefix": "64.66.153.0/24",
-        "region": "ap-southeast-3",
-        "service": "EC2",
-        "network_border_group": "ap-southeast-3"
-      },
-      {
-        "ip_prefix": "1.178.86.0/24",
         "region": "ap-southeast-3",
         "service": "EC2",
         "network_border_group": "ap-southeast-3"
@@ -52480,6 +52492,12 @@
       },
       {
         "ip_prefix": "32.203.38.0/23",
+        "region": "us-east-1",
+        "service": "EFS",
+        "network_border_group": "us-east-1"
+      },
+      {
+        "ip_prefix": "32.203.40.0/23",
         "region": "us-east-1",
         "service": "EFS",
         "network_border_group": "us-east-1"
