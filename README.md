@@ -3038,7 +3038,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.78.228.0/22 | AMAZON | ap-southeast-3 |
   | 64.66.153.0/24 | AMAZON | ap-southeast-3 |
   | 65.4.0.0/16 | AMAZON | ap-southeast-3 |
-  | 1.178.86.0/24 | AMAZON | ap-southeast-3 |
   | 54.239.1.144/28 | AMAZON | ap-southeast-3 |
   | 15.232.0.0/16 | AMAZON | ap-southeast-3 |
   | 16.79.0.0/16 | AMAZON | ap-southeast-3 |
@@ -3089,7 +3088,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.94.249.192/28 | EC2 | ap-southeast-3 |
   | 52.95.235.0/24 | EC2 | ap-southeast-3 |
   | 64.66.153.0/24 | EC2 | ap-southeast-3 |
-  | 1.178.86.0/24 | EC2 | ap-southeast-3 |
   | 15.232.0.0/16 | EC2 | ap-southeast-3 |
   | 16.79.0.0/16 | EC2 | ap-southeast-3 |
   | 15.233.0.0/16 | EC2 | ap-southeast-3 |
@@ -4277,6 +4275,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.230.15.84/31 | AMAZON | eu-central-1 |
   | 15.230.15.110/31 | AMAZON | eu-central-1 |
   | 15.230.131.0/24 | AMAZON | eu-central-1 |
+  | 16.214.60.0/22 | AMAZON | eu-central-1 |
   | 52.94.248.112/28 | AMAZON | eu-central-1 |
   | 15.230.15.134/31 | AMAZON | eu-central-1 |
   | 52.219.218.0/24 | AMAZON | eu-central-1 |
@@ -4519,6 +4518,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.150.16.0/21 | EC2 | eu-central-1 |
   | 3.120.0.0/14 | EC2 | eu-central-1 |
   | 18.198.0.0/15 | EC2 | eu-central-1 |
+  | 16.214.60.0/22 | EC2 | eu-central-1 |
   | 52.94.248.112/28 | EC2 | eu-central-1 |
   | 3.2.70.0/24 | EC2 | eu-central-1 |
   | 13.160.0.0/16 | EC2 | eu-central-1 |
@@ -5195,6 +5195,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 35.43.0.0/16 | AMAZON | eu-south-2 |
   | 15.193.148.0/22 | AMAZON | eu-south-2 |
   | 15.177.97.0/24 | AMAZON | eu-south-2 |
+  | 16.214.64.0/22 | AMAZON | eu-south-2 |
   | 52.95.138.0/24 | AMAZON | eu-south-2 |
   | 104.255.58.43/32 | AMAZON | eu-south-2 |
   | 89.60.0.0/15 | AMAZON | eu-south-2 |
@@ -5280,6 +5281,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.77.55.2/32 | EC2 | eu-south-2 |
   | 15.177.97.0/24 | EC2 | eu-south-2 |
   | 99.77.55.253/32 | EC2 | eu-south-2 |
+  | 16.214.64.0/22 | EC2 | eu-south-2 |
   | 89.60.0.0/15 | EC2 | eu-south-2 |
   | 35.42.0.0/16 | EC2 | eu-south-2 |
   | 52.94.249.240/28 | EC2 | eu-south-2 |
@@ -8984,6 +8986,8 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 32.202.234.0/23 | EFS | us-east-1 |
   | 32.203.38.0/23 | EFS | us-east-1 |
   | 32.203.40.0/23 | EFS | us-east-1 |
+  | 32.203.44.0/23 | EFS | us-east-1 |
+  | 32.203.46.0/23 | EFS | us-east-1 |
   | 18.206.107.24/29 | EC2_INSTANCE_CONNECT | us-east-1 |
   | 44.220.189.16/31 | KINESIS_VIDEO_STREAMS | us-east-1 |
   | 44.220.189.20/30 | KINESIS_VIDEO_STREAMS | us-east-1 |
