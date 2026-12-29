@@ -1,6 +1,6 @@
 {
-  "syncToken": "1798476425",
-  "createDate": "2026-12-28-16-47-05",
+  "syncToken": "1798560425",
+  "createDate": "2026-12-29-16-07-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -22861,6 +22861,12 @@
       "region": "us-west-2",
       "service": "AMAZON",
       "network_border_group": "us-west-2"
+    },
+    {
+      "ip_prefix": "1.178.86.0/24",
+      "region": "ap-southeast-3",
+      "service": "AMAZON",
+      "network_border_group": "ap-southeast-3"
     },
     {
       "ip_prefix": "1.178.172.0/23",
@@ -49599,6 +49605,12 @@
       "network_border_group": "eu-west-1"
     },
     {
+      "ip_prefix": "1.178.86.0/24",
+      "region": "ap-southeast-3",
+      "service": "EC2",
+      "network_border_group": "ap-southeast-3"
+    },
+    {
       "ip_prefix": "3.2.106.0/24",
       "region": "us-west-2",
       "service": "EC2",
@@ -68459,6 +68471,12 @@
       "network_border_group": "eu-west-2"
     },
     {
+      "ipv6_prefix": "2001:3fc7:f600::/40",
+      "region": "eusc-de-east-1",
+      "service": "AMAZON",
+      "network_border_group": "eusc-de-east-1"
+    },
+    {
       "ipv6_prefix": "2406:daeb:4000::/40",
       "region": "ap-northeast-1",
       "service": "AMAZON",
@@ -69243,6 +69261,12 @@
       "region": "eu-central-1",
       "service": "AMAZON",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "ipv6_prefix": "2001:3fc7:f200::/40",
+      "region": "eusc-de-east-1",
+      "service": "AMAZON",
+      "network_border_group": "eusc-de-east-1"
     },
     {
       "ipv6_prefix": "2400:6500:0:9::3/128",
@@ -92969,6 +92993,12 @@
       "network_border_group": "eu-west-2"
     },
     {
+      "ipv6_prefix": "2001:3fc7:f600::/40",
+      "region": "eusc-de-east-1",
+      "service": "EC2",
+      "network_border_group": "eusc-de-east-1"
+    },
+    {
       "ipv6_prefix": "2406:daeb:4000::/40",
       "region": "ap-northeast-1",
       "service": "EC2",
@@ -93627,6 +93657,12 @@
       "region": "eu-central-1",
       "service": "EC2",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "ipv6_prefix": "2001:3fc7:f200::/40",
+      "region": "eusc-de-east-1",
+      "service": "EC2",
+      "network_border_group": "eusc-de-east-1"
     },
     {
       "ipv6_prefix": "2404:c2c0:f300::/40",
