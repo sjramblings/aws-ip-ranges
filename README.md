@@ -3038,7 +3038,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 99.78.228.0/22 | AMAZON | ap-southeast-3 |
   | 64.66.153.0/24 | AMAZON | ap-southeast-3 |
   | 65.4.0.0/16 | AMAZON | ap-southeast-3 |
-  | 1.178.86.0/24 | AMAZON | ap-southeast-3 |
   | 54.239.1.144/28 | AMAZON | ap-southeast-3 |
   | 15.232.0.0/16 | AMAZON | ap-southeast-3 |
   | 16.79.0.0/16 | AMAZON | ap-southeast-3 |
@@ -3089,7 +3088,6 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 52.94.249.192/28 | EC2 | ap-southeast-3 |
   | 52.95.235.0/24 | EC2 | ap-southeast-3 |
   | 64.66.153.0/24 | EC2 | ap-southeast-3 |
-  | 1.178.86.0/24 | EC2 | ap-southeast-3 |
   | 15.232.0.0/16 | EC2 | ap-southeast-3 |
   | 16.79.0.0/16 | EC2 | ap-southeast-3 |
   | 15.233.0.0/16 | EC2 | ap-southeast-3 |
@@ -5544,6 +5542,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 15.230.182.0/24 | AMAZON | eu-west-1 |
   | 52.92.0.0/17 | AMAZON | eu-west-1 |
   | 52.93.127.202/32 | AMAZON | eu-west-1 |
+  | 69.107.13.232/29 | AMAZON | eu-west-1 |
   | 150.222.168.33/32 | AMAZON | eu-west-1 |
   | 16.189.0.0/16 | AMAZON | eu-west-1 |
   | 54.194.0.0/15 | AMAZON | eu-west-1 |
@@ -5600,6 +5599,7 @@ Bonus: It was also a fun playground for experimenting with gomplate! 🛠️💡
   | 54.72.0.0/15 | AMAZON | eu-west-1 |
   | 3.2.57.0/24 | AMAZON | eu-west-1 |
   | 150.222.107.0/24 | AMAZON | eu-west-1 |
+  | 69.107.13.224/29 | AMAZON | eu-west-1 |
   | 15.230.150.0/23 | AMAZON | eu-west-1 |
   | 52.93.49.0/24 | AMAZON | eu-west-1 |
   | 176.34.128.0/17 | AMAZON | eu-west-1 |
